@@ -12,8 +12,7 @@ A React experience backed by Supabase.
 ```bash
 git clone https://github.com/davidhjlindbergab/nakaya-world.git
 cd nakaya-world
-git switch agent/make-app-runnable
-npm install
+npm ci
 npm run dev
 ```
 
